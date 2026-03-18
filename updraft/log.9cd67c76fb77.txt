@@ -1,0 +1,245 @@
+0000.001 (0) Opened log file at time: Sat, 14 Mar 2026 15:52:43 +0000 on http://opbhlmock.local
+0000.006 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.2 WP: 6.9.4 PHP: 8.2.27 (cgi-fcgi, Windows NT ROBERTO 10.0 build 26200 (Windows 11) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 4M | 6M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.009 (0) Free space on disk containing Updraft's temporary directory: 751217.6 MB
+0000.014 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.018 (0) Semaphore (fd, wp_options) being initialised
+0000.028 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.035 (0) Set semaphore last lock (fd) time to 2026-03-14 15:52:43
+0000.038 (0) Semaphore lock (fd) complete
+0000.044 (0) Backup run: resumption=0, nonce=9cd67c76fb77, file_nonce=9cd67c76fb77 begun at=1773503563 (0s ago), job type=backup
+0000.048 (0) Scheduling a resumption (1) after 300 seconds (1773503863) in case this run gets aborted
+0000.070 (0) Checking if we have a zip executable available
+0000.075 (0) Creation of backups of directories: beginning
+0000.082 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0001.117 (0) Total entities for the zip file: 620 directories, 3570 files (0 skipped as non-modified), 58.6 MB
+0001.189 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0001.243 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0001.305 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0001.356 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0001.412 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0001.487 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0001.556 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0001.610 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0001.669 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 900 files added (on-disk size: 0 KB)
+0001.722 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0001.727 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (17.3 MB, 3570 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0029.822 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1100 files added (on-disk size: 6757.6 KB)
+0029.895 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1200 files added (on-disk size: 6757.6 KB)
+0029.969 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1300 files added (on-disk size: 6757.6 KB)
+0030.055 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1400 files added (on-disk size: 6757.6 KB)
+0030.107 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1500 files added (on-disk size: 6757.6 KB)
+0030.150 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1600 files added (on-disk size: 6757.6 KB)
+0030.194 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1700 files added (on-disk size: 6757.6 KB)
+0030.265 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1800 files added (on-disk size: 6757.6 KB)
+0030.346 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 1900 files added (on-disk size: 6757.6 KB)
+0030.412 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2000 files added (on-disk size: 6757.6 KB)
+0030.418 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.5 MB, 3570 files batched, 1001 (2002) added so far); re-opening (prior size: 6757.6 KB)
+0093.456 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2100 files added (on-disk size: 10711.9 KB)
+0093.499 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2200 files added (on-disk size: 10711.9 KB)
+0093.543 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2300 files added (on-disk size: 10711.9 KB)
+0093.591 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2400 files added (on-disk size: 10711.9 KB)
+0093.627 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2500 files added (on-disk size: 10711.9 KB)
+0093.656 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2600 files added (on-disk size: 10711.9 KB)
+0093.693 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2700 files added (on-disk size: 10711.9 KB)
+0093.729 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2800 files added (on-disk size: 10711.9 KB)
+0093.763 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 2900 files added (on-disk size: 10711.9 KB)
+0093.774 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.2 MB, 3570 files batched, 916 (2918) added so far); re-opening (prior size: 10711.9 KB)
+0126.104 (0) A useful amount of data was added after this amount of zip processing: 32.8 s (normalised: 32.6 s, rate: 784.6 KB/s)
+0126.171 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 3000 files added (on-disk size: 18208.7 KB)
+0126.210 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 3100 files added (on-disk size: 18208.7 KB)
+0126.252 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 3200 files added (on-disk size: 18208.7 KB)
+0126.286 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 3300 files added (on-disk size: 18208.7 KB)
+0126.332 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 3400 files added (on-disk size: 18208.7 KB)
+0126.364 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.tmp: 3500 files added (on-disk size: 18208.7 KB)
+0127.141 (0) Creating zip file manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.list-temp.tmp)
+0127.163 (0) Successfully created zip file manifest (size: 303049)
+0127.448 (0) Created plugins zip (0) - 19363 KB in 127.4 s (152 KB/s) (sha1: be0b81403ae78fffc27b48a94b4133dc41902b94, sha256: 07b32bfca73463c4da01bcbcad8a0f8816a9139fe7d189f5cad17c0d25d6e2de)
+0127.458 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0127.459 (0) No remote despatch: user chose no remote backup service
+0127.463 (0) Recording as successfully uploaded: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip
+0127.470 (0) Deleting zip manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip.list.tmp)
+0127.477 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0127.479 (0) Number of backup sets in history: 0; groups (db): 1
+0127.482 (0) Number of backup sets in history: 0; groups (files): 1
+0127.484 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0127.499 (0) Beginning creation of dump of themes (split every: 400 MB)
+0128.285 (0) Total entities for the zip file: 551 directories, 2157 files (0 skipped as non-modified), 63.9 MB
+0128.340 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0128.386 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0128.463 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0128.551 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0128.640 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0128.718 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0128.796 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 700 files added (on-disk size: 0 KB)
+0128.834 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.1 MB, 2157 files batched, 746 (746) added so far); re-opening (prior size: 0 KB)
+0164.175 (0) A useful amount of data was added after this amount of zip processing: 36.9 s (normalised: 36.8 s, rate: 696.2 KB/s)
+0164.215 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 800 files added (on-disk size: 8796.2 KB)
+0164.286 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 900 files added (on-disk size: 8796.2 KB)
+0164.343 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1000 files added (on-disk size: 8796.2 KB)
+0164.387 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1100 files added (on-disk size: 8796.2 KB)
+0164.440 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1200 files added (on-disk size: 8796.2 KB)
+0164.493 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1300 files added (on-disk size: 8796.2 KB)
+0164.554 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1400 files added (on-disk size: 8796.2 KB)
+0164.616 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1500 files added (on-disk size: 8796.2 KB)
+0164.672 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1600 files added (on-disk size: 8796.2 KB)
+0164.715 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1700 files added (on-disk size: 8796.2 KB)
+0164.726 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25 MB, 2157 files batched, 994 (1740) added so far); re-opening (prior size: 8796.2 KB)
+0207.986 (0) A useful amount of data was added after this amount of zip processing: 44.7 s (normalised: 44.7 s, rate: 572.6 KB/s)
+0208.035 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1800 files added (on-disk size: 18726 KB)
+0208.080 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 1900 files added (on-disk size: 18726 KB)
+0208.125 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 2000 files added (on-disk size: 18726 KB)
+0208.179 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.tmp: 2100 files added (on-disk size: 18726 KB)
+0223.496 (0) Creating zip file manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.list-temp.tmp)
+0223.506 (0) Successfully created zip file manifest (size: 155693)
+0223.928 (0) Created themes zip (0) - 31656.3 KB in 96.4 s (328.3 KB/s) (sha1: 387669bffddbaea3b5e0113694c4db06ed775124, sha256: 1356574425a16ff5c670097eefce5cf2362ae679e9a8017608d3719c1555912c)
+0223.937 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0223.939 (0) No remote despatch: user chose no remote backup service
+0223.941 (0) Recording as successfully uploaded: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip
+0223.946 (0) Deleting zip manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip.list.tmp)
+0223.950 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0223.954 (0) Number of backup sets in history: 0; groups (db): 1
+0223.956 (0) Number of backup sets in history: 0; groups (files): 1
+0223.958 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0223.970 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0223.972 (0) Looking for candidates to backup in: C:\Users\robpi\Local Sites\opbhlmock\app\public/wp-content/uploads
+0223.974 (0) finding files: 2026: adding to list (1)
+0223.976 (0) finding files: ast-block-templates-json: adding to list (2)
+0223.978 (0) finding files: astra-sites: adding to list (3)
+0223.980 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0224.014 (0) Total entities for the zip file: 5 directories, 136 files (0 skipped as non-modified), 19.6 MB
+0224.065 (0) Zip: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0225.289 (0) Creating zip file manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-uploads.zip.list-temp.tmp)
+0225.329 (0) Successfully created zip file manifest (size: 9435)
+0225.372 (0) Created uploads zip (0) - 1739.6 KB in 1.4 s (1255.7 KB/s) (sha1: 42ba41bef8f14f6a0ab40736730f25ae52a42d9d, sha256: c7b90b61531b004517a7c04019751692e7fdf6ea0d5c7cbfe809144df4976a86)
+0225.388 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0225.393 (0) No remote despatch: user chose no remote backup service
+0225.398 (0) Recording as successfully uploaded: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-uploads.zip
+0225.406 (0) Deleting zip manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-uploads.zip.list.tmp)
+0225.415 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0225.420 (0) Number of backup sets in history: 0; groups (db): 1
+0225.423 (0) Number of backup sets in history: 0; groups (files): 1
+0225.426 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0225.439 (0) No backup of mu-plugins: excluded by user's options
+0225.446 (0) Beginning backup of other directories found in the content directory (index: 0)
+0225.449 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0225.452 (0) Looking for candidates to backup in: C:\Users\robpi\Local Sites\opbhlmock\app\public/wp-content
+0225.455 (0) finding files: fonts: adding to list (1)
+0225.458 (0) finding files: index.php: adding to list (2)
+0225.461 (0) finding files: plugins: skipping: this is the plugins directory
+0225.465 (0) finding files: themes: skipping: this is the themes directory
+0225.467 (0) finding files: updraft: skipping: this is the updraft directory
+0225.470 (0) finding files: upgrade: skipping: excluded by options
+0225.472 (0) finding files: uploads: skipping: this is the uploads directory
+0225.486 (0) Total entities for the zip file: 2 directories, 12 files (0 skipped as non-modified), 0.3 MB
+0225.667 (0) Creating zip file manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-others.zip.list-temp.tmp)
+0225.672 (0) Successfully created zip file manifest (size: 677)
+0225.689 (0) Created others zip (0) - 292 KB in 0.2 s (1386.4 KB/s) (sha1: a3c88cc5646b4b4a3121163497786d3495e9806e, sha256: d29a26509cc980945c59d46d287eaf823e0c86c546b2133d3f8582e640223950)
+0225.696 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0225.698 (0) No remote despatch: user chose no remote backup service
+0225.700 (0) Recording as successfully uploaded: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-others.zip
+0225.704 (0) Deleting zip manifest (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-others.zip.list.tmp)
+0225.709 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0225.711 (0) Number of backup sets in history: 0; groups (db): 1
+0225.713 (0) Number of backup sets in history: 0; groups (files): 1
+0225.715 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0225.729 (0) Saving backup status to database (elements: 8)
+0225.734 (0) Beginning creation of database dump (WordPress DB)
+0225.736 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0225.767 (0) Table wp_options: Total expected rows (via COUNT): 483
+0225.768 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0225.815 (0) Table wp_options: Rows added in this batch (next record: 752): 479 (uncompressed bytes in this segment=1271430) in 0.06 seconds
+0225.836 (0) Table wp_options: finishing file(s) (2, 205.6 KB)
+0225.850 (0) Table wp_users: Total expected rows (via COUNT): 1
+0225.852 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0225.858 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1441) in 0.01 seconds
+0225.870 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0225.884 (0) Table wp_usermeta: Total expected rows (via COUNT): 27
+0225.887 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0225.892 (0) Table wp_usermeta: Rows added in this batch (next record: 27): 27 (uncompressed bytes in this segment=2997) in 0.01 seconds
+0225.903 (0) Table wp_usermeta: finishing file(s) (2, 1.5 KB)
+0225.918 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0225.922 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=677) in 0.01 seconds
+0225.941 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0225.954 (0) Table wp_comments: Total expected rows (via COUNT): 1
+0225.957 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0225.962 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2118) in 0.01 seconds
+0225.980 (0) Table wp_comments: finishing file(s) (2, 0.7 KB)
+0226.020 (0) Table wp_links: Total expected rows (via COUNT): 0
+0226.025 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1298) in 0.04 seconds
+0226.035 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0226.049 (0) Table wp_postmeta: Total expected rows (approximate): 1493
+0226.061 (0) Table wp_postmeta: Rows added in this batch (next record: 1882): 1505 (uncompressed bytes in this segment=76929) in 0.02 seconds
+0226.081 (0) Table wp_postmeta: finishing file(s) (2, 13 KB)
+0226.094 (0) Table wp_posts: Total expected rows (via COUNT): 282
+0226.096 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0226.105 (0) Table wp_posts: Rows added in this batch (next record: 321): 282 (uncompressed bytes in this segment=121361) in 0.02 seconds
+0226.117 (0) Table wp_posts: finishing file(s) (2, 16.2 KB)
+0226.127 (0) Table wp_term_relationships: Total expected rows (approximate): 301
+0226.134 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 298 (uncompressed bytes in this segment=4919) in 0.01 seconds
+0226.148 (0) Table wp_term_relationships: finishing file(s) (2, 1.2 KB)
+0226.164 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 29
+0226.166 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0226.174 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 36): 29 (uncompressed bytes in this segment=1847) in 0.02 seconds
+0226.191 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.7 KB)
+0226.206 (0) Table wp_termmeta: Total expected rows (via COUNT): 16
+0226.209 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0226.214 (0) Table wp_termmeta: Rows added in this batch (next record: 16): 16 (uncompressed bytes in this segment=1136) in 0.01 seconds
+0226.228 (0) Table wp_termmeta: finishing file(s) (2, 0.5 KB)
+0226.239 (0) Table wp_terms: Total expected rows (via COUNT): 29
+0226.241 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0226.246 (0) Table wp_terms: Rows added in this batch (next record: 36): 29 (uncompressed bytes in this segment=1639) in 0.01 seconds
+0226.256 (0) Table wp_terms: finishing file(s) (2, 0.8 KB)
+0226.260 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_options.table.tmpr753.gz (1/12/fopen): adding to final database dump
+0226.271 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_options.table.gz (2/12/fopen): adding to final database dump
+0226.274 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_users.table.tmpr2.gz (3/12/fopen): adding to final database dump
+0226.277 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_users.table.gz (4/12/fopen): adding to final database dump
+0226.283 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_usermeta.table.tmpr28.gz (5/12/fopen): adding to final database dump
+0226.286 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_usermeta.table.gz (6/12/fopen): adding to final database dump
+0226.289 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_commentmeta.table.tmpr0.gz (7/12/fopen): adding to final database dump
+0226.292 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_commentmeta.table.gz (8/12/fopen): adding to final database dump
+0226.295 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_comments.table.tmpr2.gz (9/12/fopen): adding to final database dump
+0226.298 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_comments.table.gz (10/12/fopen): adding to final database dump
+0226.301 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_links.table.tmpr0.gz (11/12/fopen): adding to final database dump
+0226.304 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_links.table.gz (12/12/fopen): adding to final database dump
+0226.307 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_postmeta.table.tmpr1883.gz (13/12/fopen): adding to final database dump
+0226.310 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_postmeta.table.gz (14/12/fopen): adding to final database dump
+0226.313 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_posts.table.tmpr322.gz (15/12/fopen): adding to final database dump
+0226.318 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_posts.table.gz (16/12/fopen): adding to final database dump
+0226.321 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_term_relationships.table.tmpr100001.gz (17/12/fopen): adding to final database dump
+0226.324 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_term_relationships.table.gz (18/12/fopen): adding to final database dump
+0226.327 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_term_taxonomy.table.tmpr37.gz (19/12/fopen): adding to final database dump
+0226.330 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_term_taxonomy.table.gz (20/12/fopen): adding to final database dump
+0226.332 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_termmeta.table.tmpr17.gz (21/12/fopen): adding to final database dump
+0226.334 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_termmeta.table.gz (22/12/fopen): adding to final database dump
+0226.339 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_terms.table.tmpr37.gz (23/12/fopen): adding to final database dump
+0226.341 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db-table-wp_terms.table.gz (24/12/fopen): adding to final database dump
+0226.361 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db.gz: finished writing out complete database file (241.9 KB)
+0226.383 (0) Total database tables backed up: 12 (backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db.gz, size: 247832, sha1: d6bf778a6391ff95913d6d1062b197838204e5a9, sha256: 93ad7bd0154aab0b06bac21375c961b2043bca6de0b32285ca54b937fd6ba9fc)
+0226.395 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-plugins.zip: plugins: This file has already been successfully processed
+0226.397 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-themes.zip: themes: This file has already been successfully processed
+0226.399 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-uploads.zip: uploads: This file has already been successfully processed
+0226.402 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-others.zip: others: This file has already been successfully processed
+0226.404 (0) backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db.gz: db: This file has not yet been successfully uploaded: will queue
+0226.406 (0) Saving backup history. Total backup size: 52 MB
+0226.412 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0226.420 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0226.423 (0) No remote despatch: user chose no remote backup service
+0226.426 (0) Recording as successfully uploaded: backup_2026-03-14-1152_Ottawa_Premier_Ball_Hockey_Leagu_9cd67c76fb77-db.gz
+0226.435 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0226.438 (0) Number of backup sets in history: 1; groups (db): 1
+0226.440 (0) Examining (for databases) backup set with group_id=0, nonce=9cd67c76fb77, datestamp=1773503563 (Mar 14 2026 15:52:43)
+0226.443 (0) This backup set is the backup set just made, so will not be deleted.
+0226.443 (0) Number of backup sets in history: 1; groups (files): 1
+0226.446 (0) Examining (for files) backup set with nonce=9cd67c76fb77, datestamp=1773503563 (Mar 14 2026 15:52:43)
+0226.446 (0) This backup set is the backup set just made, so will not be deleted.
+0226.448 (0) This backup set is the backup set just made, so will not be deleted.
+0226.449 (0) This backup set is the backup set just made, so will not be deleted.
+0226.449 (0) This backup set is the backup set just made, so will not be deleted.
+0226.449 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0226.451 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0226.457 (0) Resume backup (9cd67c76fb77, 0): finish run
+0226.465 (0) Decremented the semaphore (fd) by 1
+0226.470 (0) Semaphore (fd) unlocked
+0226.472 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0226.480 (0) No email will/can be sent - the user has not configured an email address.
+0226.482 (0) The backup succeeded and is now complete
